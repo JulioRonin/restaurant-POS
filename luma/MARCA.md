@@ -8,44 +8,46 @@ Fuente: conversación «Crear identidad de desayunos».
 - **Filosofía:** Clásicos que permanecen. Ideas que evolucionan.
 - **No comunica prisa, comunica facilidad.** Sirve a quien tiene 15 minutos y a quien se queda.
 - **Personalidad:** boutique contemporánea, minimalista, cálida, cercana.
-- **Oferta:** The Classics · The Lab Series · Seasonal Editions (8 a 12 semanas) · Coffee & Drinks.
+- **Oferta:** chilaquiles, sándwiches de huevo y bebidas. Ver Menú. Ediciones de temporada más adelante.
 - **LUMA Tasting Club:** los clientes frecuentes prueban las recetas nuevas antes de su lanzamiento.
 - **Lugar y horario:** puesto de 3 × 2 m y 3 m de alto, 8:00 a. m. a 1:00 p. m.
 
-## Logotipo
-El nombre es la identidad. Sin soles, arcos de amanecer, estrellas, tazas ni cubiertos.
+## Logotipo (versión 2)
+Logo aportado por la persona dueña de la marca, redibujado en vector. Sustituye a todas las direcciones anteriores (`logo/archivo/` y el historial de git).
 
-| Dirección | Idea | Estado |
-|---|---|---|
-| A · Continua | U y M son una sola línea | **Elegida y rediseñada** |
-| B · Ritual | La curva de un cuenco se repite en U, M y A | Archivada |
-| C · Módulo | Un solo arco construye U, M y A | Archivada |
+Mejora en la unión de la U y la M: la curva se afina antes de subir, el bucle de la M es más abierto y la línea fina cruza sin quiebres.
 
-### Archivos (`logo/final/`, en olive, oat y negro)
-- `luma-principal`: letrero, menú y piezas grandes.
-- `luma-pequeno`: trazos reforzados para menos de unos 4 cm de ancho, stickers y pantalla.
-- `luma-monograma`: avatar y favicon.
-- `luma-sello`: stickers de cierre y empaques.
+En `logo/final/`, en olivo, crema, negro y blanco:
+- `luma-principal`: letrero, menú, bolsa. Desde 40 mm.
+- `luma-pequeno`: líneas finas reforzadas para stickers, vasos y pantalla. Desde 20 mm.
+- `luma-monograma`: foto de perfil y sellos. `luma-estrella`: detalle.
 - Las versiones `-descriptor` incluyen BREAKFAST LAB.
 
-`logo/laminas/` presentación · `logo/svg/` vectores · `logo/fuente/` script que los genera.
-
-`entrega/` manual de marca en PDF y paquete ZIP completo.
-
 ## Color
-| Olive Ink | Muted Moss | Warm Taupe | Oat Cream | Soft Clay | Blue Haze |
+| Olivo | Crema | Pistache | Trigo | Mantequilla | Naranja |
 |---|---|---|---|---|---|
-| `#30372F` | `#777A68` | `#B9A795` | `#F1EADF` | `#B9785D` | `#A6ADB0` |
-
-Institucional: Olive Ink + Oat Cream. Soft Clay para promociones y especiales.
+| `#373E2F` | `#F0E6D2` | `#C2C79E` | `#B9AE88` | `#EBCB5B` | `#C9681F` |
 
 ## Tipografía
-- **Playfair** (regular e itálica): titulares, platillos y frases. Es la base del logotipo.
-- **Instrument Sans**: descripciones, precios, horarios y app.
+**Playfair** para titulares gigantes y platillos. **Instrument Sans** para lo demás. Ambas SIL OFL.
 
-Ambas con licencia abierta SIL OFL, gratuitas para uso comercial. Sustituyen a Manrope y DM Mono.
+## Fotografía
+Tres recursos: recorte sobre color plano, duotono sobre su mismo tono y textura en blanco y negro. Un protagonista por pieza.
+Las fotos de `fotos/` son generadas con IA y provisionales.
+
+## Menú
+- **Chilaquiles:** verdes, rojos, poblana, chipotle. Extra: huevo o pollo.
+- **Sándwiches de huevo:** jamón y chorizo; jamón y espinacas; espinacas; tocino; jalapeño y cebolla morada (con jamón).
+- **Bebidas:** café 16 oz, jugo de naranja 16 oz, agua en botella.
+- Sin omelette.
+
+## Archivos
+`entrega/` manual y ZIP · `menu/` carta y tablero · `aplicaciones/` láminas · `logo/fuente/` scripts.
 
 ## Pendiente
-- Aprobar el logotipo final.
-- Verificar disponibilidad del nombre y registro de marca en México antes de imprimir.
+- Precios (hoy dicen $00).
+- Confirmar los sándwiches de jamón y chorizo, y de jalapeño (¿lleva huevo?).
+- Fotos reales de los platillos.
+- Verificar el nombre y registro de marca en México antes de imprimir.
+- Prueba de color con la imprenta.
 - Integración con ServiRest: fase posterior.

@@ -1,0 +1,8 @@
+const fs=require('fs');const {chromium}=require('playwright');const R='/home/user/restaurant-POS/luma/';
+const g=(n,c,w,x='')=>`<div style="width:${w}px;${x}">${fs.readFileSync(R+`logo/final/luma-${n}-${c}.svg`,'utf8')}</div>`;
+const ff=(n,f,s='normal')=>`@font-face{font-family:${n};font-style:${s};font-weight:300 900;font-stretch:75% 113%;src:url(data:font/ttf;base64,${fs.readFileSync(__dirname+'/f2/'+f).toString('base64')})}`;
+const IM={};const im=n=>IM[n]??=(()=>{const f=__dirname+'/fotos/'+n;return `data:image/${n.endsWith('png')?'png':'jpeg'};base64,${fs.readFileSync(f).toString('base64')}`})();
+const ph=(n,w,x='')=>`<img src="${im(n)}" style="width:${w}px;display:block;${x}">`;
+const css=ff('PF','Playfair.ttf')+ff('PF','PlayfairItalic.ttf','italic')+ff('IS','Instrument.ttf')+`*{box-sizing:border-box;margin:0;-webkit-print-color-adjust:exact}body{font:400 20px/1.45 IS;color:#373E2F;background:#F0E6D2}svg{display:block;width:100%;height:auto}.c{display:flex;align-items:center;justify-content:center}.g{display:grid}.a{position:absolute}.r{position:relative;overflow:hidden}h1,h2,h3{font-family:PF;font-weight:400;line-height:1;letter-spacing:-.01em}`;
+const O='#373E2F',K='#F0E6D2',PI='#C2C79E',TR='#B9AE88',MA='#EBCB5B',NA='#C9681F';
+module.exports={fs,chromium,R,g,ph,im,css,O,K,PI,TR,MA,NA};
