@@ -17,9 +17,16 @@ El nombre es la identidad. Sin soles, arcos de amanecer, estrellas, tazas ni cub
 
 | Dirección | Idea | Estado |
 |---|---|---|
-| A · Continua | U y M comparten una sola asta | Propuesta |
-| B · Ritual | La curva de un cuenco se repite en U, M y A | Propuesta recomendada |
-| C · Módulo | Un solo arco construye U, M y A | Propuesta |
+| A · Continua | U y M son una sola línea | **Elegida y rediseñada** |
+| B · Ritual | La curva de un cuenco se repite en U, M y A | Archivada |
+| C · Módulo | Un solo arco construye U, M y A | Archivada |
+
+### Archivos (`logo/final/`, en olive, oat y negro)
+- `luma-principal`: letrero, menú y piezas grandes.
+- `luma-pequeno`: trazos reforzados para menos de unos 4 cm de ancho, stickers y pantalla.
+- `luma-monograma`: avatar y favicon.
+- `luma-sello`: stickers de cierre y empaques.
+- Las versiones `-descriptor` incluyen BREAKFAST LAB.
 
 `logo/laminas/` presentación · `logo/svg/` vectores · `logo/fuente/` script que los genera.
 
@@ -31,11 +38,12 @@ El nombre es la identidad. Sin soles, arcos de amanecer, estrellas, tazas ni cub
 Institucional: Olive Ink + Oat Cream. Soft Clay para promociones y especiales.
 
 ## Tipografía
-Manrope para textos y menú, DM Mono para horarios y detalles (ambas de licencia abierta).
-La tipografía de titulares se define junto con el logo elegido.
+- **Playfair** (regular e itálica): titulares, platillos y frases. Es la base del logotipo.
+- **Instrument Sans**: descripciones, precios, horarios y app.
+
+Ambas con licencia abierta SIL OFL, gratuitas para uso comercial. Sustituyen a Manrope y DM Mono.
 
 ## Pendiente
-- Elegir la dirección del logo.
-- Versión compacta para avatar y favicon.
+- Aprobar el logotipo final.
 - Verificar disponibilidad del nombre y registro de marca en México antes de imprimir.
 - Integración con ServiRest: fase posterior.
