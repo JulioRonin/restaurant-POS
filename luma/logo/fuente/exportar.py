@@ -12,8 +12,8 @@ def txt(s,size,tr):
 def desc(p,size,w,y):
     b=p.bounds; s='BREAKFAST LAB'; n=txt(s,size,0).bounds; W=1863*w; t=txt(s,size,(W-(n[2]-n[0]))/12); c=t.bounds
     return union(p,move(t,984-(c[0]+c[2])/2,y-c[1]))
-from mono import nest,lazo,sello
-piezas={'luma-principal':logo(),'luma-principal-descriptor':desc(logo(),118,.67,800),'luma-pequeno':logo(19,122),'luma-pequeno-descriptor':desc(logo(19,122),178,.86,790),'luma-monograma':nest(),'luma-monograma-pequeno':nest(15),'luma-trazo':lazo(),'luma-sello':sello(),'luma-estrella':estrella(0,0,100)}
+from mono import eme,lazo,sello
+piezas={'luma-principal':logo(),'luma-principal-descriptor':desc(logo(),118,.67,800),'luma-pequeno':logo(19,122),'luma-pequeno-descriptor':desc(logo(19,122),178,.86,790),'luma-monograma':eme(),'luma-monograma-pequeno':eme(20,74,915,190),'luma-trazo':lazo(),'luma-sello':sello(),'luma-estrella':estrella(0,0,100)}
 O=sys.argv[1]; shutil.rmtree(O,ignore_errors=True); os.makedirs(O)
 for n,p in piezas.items():
     x0,y0,x1,y1=p.bounds; v=f"{x0-10:.0f} {y0-10:.0f} {x1-x0+20:.0f} {y1-y0+20:.0f}"

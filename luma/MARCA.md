@@ -20,7 +20,7 @@ Mejora en la unión de la U y la M: la curva se afina antes de subir, el bucle d
 En `logo/final/`, en olivo, crema, negro y blanco:
 - `luma-principal`: letrero, menú, bolsa. Desde 40 mm.
 - `luma-pequeno`: líneas finas reforzadas para stickers, vasos y pantalla. Desde 20 mm.
-- `luma-monograma`: la L abraza la M en lazo del logo. Desde 12 mm; para menos, `luma-monograma-pequeno`.
+- `luma-monograma`: la M en lazo del logo con su estrella, pequeña, arriba a la izquierda. Desde 15 mm; para menos, `luma-monograma-pequeno`.
 - `luma-sello`: sticker de cierre, desde 35 mm. `luma-trazo`: la M sola, para empaque a gran escala.
 - `luma-estrella`: detalle.
 - Las versiones `-descriptor` incluyen BREAKFAST LAB.
@@ -42,17 +42,26 @@ Los cuatro acentos salen de las cuatro salsas.
 
 No copiar composiciones de otras marcas. Las fotos de `fotos/` se generaron con IA (Higgsfield) y son provisionales.
 
-## Menú
-- **Chilaquiles:** verdes, rojos, poblana, chipotle. Extra: huevo o pollo.
-- **Sándwiches de huevo:** jamón y chorizo; jamón y espinacas; espinacas; tocino; jalapeño y cebolla morada (con huevo y jamón).
-- **Bebidas:** café 16 oz, jugo de naranja 16 oz, agua en botella.
-- Sin omelette.
+## Menú (precios en pesos)
+**Chilaquiles, $100:** verdes, rojos, poblana, chipotle. Huevo +$10, pollo +$15.
+
+**Sándwiches de huevo, $110**
+| Nombre | Lleva |
+|---|---|
+| LUMA Classic | Huevo revuelto, jamón y chorizo |
+| Media Mañana | Huevo revuelto, jamón y espinacas |
+| Jardín | Huevo revuelto y espinacas |
+| Domingo | Huevo revuelto y tocino |
+| Despertador | Huevo revuelto, jamón, jalapeño y cebolla morada |
+
+**Bebidas:** café 16 oz $25, jugo de naranja 16 oz $25, agua en botella $15.
+
+Sin omelette.
 
 ## Archivos
 `entrega/` manual y ZIP · `menu/` carta y tablero · `aplicaciones/` láminas · `logo/fuente/` scripts.
 
 ## Pendiente
-- Precios (hoy dicen $00).
 - Fotos reales de los platillos.
 - Verificar el nombre y registro de marca en México antes de imprimir.
 - Prueba de color con la imprenta.

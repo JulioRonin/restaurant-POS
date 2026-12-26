@@ -55,12 +55,13 @@ def circ(r,w,c=(0,0)):
     k=.5523
     def o(r): return P(f"M{r},0C{r},{r*k} {r*k},{r} 0,{r}C{-r*k},{r} {-r},{r*k} {-r},0C{-r},{-r*k} {-r*k},{-r} 0,{-r}C{r*k},{-r} {r},{-r*k} {r},0Z")
     return cut(o(r),o(r-w))
+def eme(m=0,r=50,x=930,y=196): return union(lazo(m),estrella(x,y,r))
 def sello():
-    p=nest(); x0,y0,x1,y1=p.bounds; s=560/(x1-x0); p=move(p,-(x0+x1)/2*s,-(y0+y1)/2*s,s)
-    return union(p,circ(560,7),circ(425,4),arco('BREAKFAST LAB',462,64,17,(0,0)),arco('UN BUEN DESAYUNO, A TU RITMO',462,48,9,(0,0),False),estrella(-492,-30,30),estrella(492,-30,30))
+    p=eme(0,56,925,192); x0,y0,x1,y1=p.bounds; s=570/(x1-x0); p=move(p,-(x0+x1)/2*s,-(y0+y1)/2*s,s)
+    return union(p,circ(560,7),circ(425,4),arco('BREAKFAST LAB',462,64,17,(0,0)),arco('UN BUEN DESAYUNO, A TU RITMO',462,48,9,(0,0),False))
 if __name__=='__main__':
     h=''
-    for f in (lazo,nest,hilo,sello):
+    for f in (eme,lambda:eme(20,74,915,190),lazo,sello):
         p=f();x0,y0,x1,y1=p.bounds; s=f'viewBox="{x0-10} {y0-10} {x1-x0+20} {y1-y0+20}"><path fill="CC" d="{d(p)}"/></svg>'
         H=430 if f is not hilo else 230
         h+=f'<div style="background:#F0E6D2;height:640px;display:flex;align-items:center;justify-content:center;gap:50px"><svg height={H} {s}<svg height={H*.14} {s}</div>'.replace('CC',OL)
