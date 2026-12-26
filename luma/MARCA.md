@@ -30,6 +30,8 @@ El nombre es la identidad. Sin soles, arcos de amanecer, estrellas, tazas ni cub
 
 `logo/laminas/` presentación · `logo/svg/` vectores · `logo/fuente/` script que los genera.
 
+`entrega/` manual de marca en PDF y paquete ZIP completo.
+
 ## Color
 | Olive Ink | Muted Moss | Warm Taupe | Oat Cream | Soft Clay | Blue Haze |
 |---|---|---|---|---|---|
