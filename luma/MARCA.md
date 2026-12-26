@@ -21,7 +21,7 @@ En `logo/final/`, en olivo, crema, negro y blanco:
 - `luma-principal`: letrero, menú, bolsa. Desde 40 mm.
 - `luma-pequeno`: líneas finas reforzadas para stickers, vasos y pantalla. Desde 20 mm.
 - `luma-monograma`: la M en lazo del logo con su estrella, pequeña, arriba a la izquierda. Desde 15 mm; para menos, `luma-monograma-pequeno`.
-- `luma-sello`: sticker de cierre, desde 35 mm. `luma-trazo`: la M sola, para empaque a gran escala.
+- `luma-sello`: sticker de cierre, desde 35 mm. `luma-trazo`: la M sola, recurso gráfico para fotos y fondos.
 - `luma-estrella`: detalle.
 - Las versiones `-descriptor` incluyen BREAKFAST LAB.
 
@@ -31,6 +31,10 @@ Los cuatro acentos salen de las cuatro salsas.
 | Olivo | Crema | Tomatillo | Guajillo | Poblana | Chipotle |
 |---|---|---|---|---|---|
 | `#373E2F` | `#F0E6D2` | `#8E9A2F` | `#7C2A17` | `#C3CB92` | `#D17C38` |
+
+## Empaque
+- **Bolsa:** kraft café común, con el monograma en una sola tinta olivo y sticker crema de cierre.
+- **Vaso y envoltura:** fondo crema, monograma completo con su estrella en olivo.
 
 ## Tipografía
 **Playfair** para titulares cortos y platillos. **Instrument Sans** para lo demás. Ambas SIL OFL.
