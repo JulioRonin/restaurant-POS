@@ -20,24 +20,31 @@ Mejora en la unión de la U y la M: la curva se afina antes de subir, el bucle d
 En `logo/final/`, en olivo, crema, negro y blanco:
 - `luma-principal`: letrero, menú, bolsa. Desde 40 mm.
 - `luma-pequeno`: líneas finas reforzadas para stickers, vasos y pantalla. Desde 20 mm.
-- `luma-monograma`: foto de perfil y sellos. `luma-estrella`: detalle.
+- `luma-monograma`: la L abraza la M en lazo del logo. Desde 12 mm; para menos, `luma-monograma-pequeno`.
+- `luma-sello`: sticker de cierre, desde 35 mm. `luma-trazo`: la M sola, para empaque a gran escala.
+- `luma-estrella`: detalle.
 - Las versiones `-descriptor` incluyen BREAKFAST LAB.
 
 ## Color
-| Olivo | Crema | Pistache | Trigo | Mantequilla | Naranja |
+Los cuatro acentos salen de las cuatro salsas.
+
+| Olivo | Crema | Tomatillo | Guajillo | Poblana | Chipotle |
 |---|---|---|---|---|---|
-| `#373E2F` | `#F0E6D2` | `#C2C79E` | `#B9AE88` | `#EBCB5B` | `#C9681F` |
+| `#373E2F` | `#F0E6D2` | `#8E9A2F` | `#7C2A17` | `#C3CB92` | `#D17C38` |
 
 ## Tipografía
-**Playfair** para titulares gigantes y platillos. **Instrument Sans** para lo demás. Ambas SIL OFL.
+**Playfair** para titulares cortos y platillos. **Instrument Sans** para lo demás. Ambas SIL OFL.
 
-## Fotografía
-Tres recursos: recorte sobre color plano, duotono sobre su mismo tono y textura en blanco y negro. Un protagonista por pieza.
-Las fotos de `fotos/` son generadas con IA y provisionales.
+## Fotografía: mundo propio de LUMA
+1. **El trazo:** la línea del logo aparece hecha de salsa, vapor, luz o totopos.
+2. **La luz de las ocho:** sol bajo, sombras largas. La estrella es luz, no adorno.
+3. **La pausa:** personas y manos sin prisa.
+
+No copiar composiciones de otras marcas. Las fotos de `fotos/` se generaron con IA (Higgsfield) y son provisionales.
 
 ## Menú
 - **Chilaquiles:** verdes, rojos, poblana, chipotle. Extra: huevo o pollo.
-- **Sándwiches de huevo:** jamón y chorizo; jamón y espinacas; espinacas; tocino; jalapeño y cebolla morada (con jamón).
+- **Sándwiches de huevo:** jamón y chorizo; jamón y espinacas; espinacas; tocino; jalapeño y cebolla morada (con huevo y jamón).
 - **Bebidas:** café 16 oz, jugo de naranja 16 oz, agua en botella.
 - Sin omelette.
 
@@ -46,7 +53,6 @@ Las fotos de `fotos/` son generadas con IA y provisionales.
 
 ## Pendiente
 - Precios (hoy dicen $00).
-- Confirmar los sándwiches de jamón y chorizo, y de jalapeño (¿lleva huevo?).
 - Fotos reales de los platillos.
 - Verificar el nombre y registro de marca en México antes de imprimir.
 - Prueba de color con la imprenta.
